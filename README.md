@@ -17,4 +17,4 @@ Senior Software Engineer working with backend, distributed systems, applied AI, 
 
 ## Links
 
-[penalva.me](https://penalva.me) · [LinkedIn](https://www.linkedin.com/in/yanpenalva/) · [yanpenabr@gmail.com](mailto:yanpenabr@gmail.com)
+[www.penalva.me](https://www.penalva.me) · [LinkedIn](https://www.linkedin.com/in/yanpenalva/) · [yanpenabr@gmail.com](mailto:yanpenabr@gmail.com)
